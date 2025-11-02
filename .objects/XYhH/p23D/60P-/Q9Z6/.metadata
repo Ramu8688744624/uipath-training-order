@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New Order",
+  "Type": "Element",
+  "Id": "Q9Z6EzuK-ECCxouUtnKCYw",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/Q9Z6EzuK-ECCxouUtnKCYw",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/60P-5GnjzkWMQYkkcD_VYA",
+  "Created": "2025-10-29T14:17:20.5088622Z",
+  "Updated": "2025-10-29T14:17:20.5088622Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

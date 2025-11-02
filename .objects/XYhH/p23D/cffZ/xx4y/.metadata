@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Please take note of you…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "xx4yseP8Q0WUfpj6KJDBMw",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/xx4yseP8Q0WUfpj6KJDBMw",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/cffZgm2AbUyJZL_037rTmg",
+  "Created": "2025-11-01T06:25:02.2383398Z",
+  "Updated": "2025-11-01T06:25:02.2383398Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

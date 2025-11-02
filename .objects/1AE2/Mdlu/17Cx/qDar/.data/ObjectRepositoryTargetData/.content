@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="UqML5HDUbEKc2M21SYeTTw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="a56a5b19-fd75-4858-af89-82806dde543b" CvTextArea="26, 6, 43, 15" CvTextArgument="Options" CvType="Text" DesignTimeRectangle="26, 6, 43, 15" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="8ce531f9-5bbb-4bcf-8130-2b50993a5233" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmMenu' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fa8ede6229a13bf2e54b189322d528f4.png" xmlns="">0XqtkVxFSWkeTqd5gDxhpBw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

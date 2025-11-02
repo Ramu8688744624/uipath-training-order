@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="x6tCVmyxH0GiyZn2Uci8ow" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvElementArea="116, 106, 101, 21" CvType="InputBox" DesignTimeRectangle="117, 107, 100, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='txtUnitprice' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="3b7ec890-4e90-4314-9165-05f4423f7c24" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmAddOrder' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvTextArea="23, 114, 46, 13" CvTextArgument="Unit price" CvType="Text" DesignTimeRectangle="21, 114, 52, 13" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='Label7' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Unit price' /&gt;" Guid="080fa38d-0f94-4d01-a41b-a2cf8cea4265" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="7b9c0277ca24afd1b8257dc10c696ed2.png" xmlns="">0SnoaIaAwKkeQEk_4wIlyNg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

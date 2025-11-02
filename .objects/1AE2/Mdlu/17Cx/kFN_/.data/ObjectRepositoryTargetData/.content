@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Qn_7fwDcAEa-Cgi0VmbalA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8b2a598a-e792-4167-85d9-d4af578c9932" CvElementArea="67, 106, 73, 21" CvTextArea="85, 110, 33, 13" CvTextArgument="Sign In" CvType="Button" DesignTimeRectangle="66, 105, 75, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='Button1' /&gt;" Guid="f08d3caa-fe1d-42c5-ab29-4c4b493fd206" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmLogin' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="429ed20c6b2351921a096c0675ce6b8e.png" xmlns="">0uoN9vK-hEEyyr5KY2aWKcw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

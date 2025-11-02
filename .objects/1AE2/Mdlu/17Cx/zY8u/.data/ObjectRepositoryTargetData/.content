@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="rdtHJx7VGk-xkHtedg42Bw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="8b2a598a-e792-4167-85d9-d4af578c9932" CvElementArea="89, 72, 102, 21" CvType="InputBox" DesignTimeRectangle="90, 73, 100, 20" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='txtPassword' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="870d4161-bd49-4b59-9c22-f3b10c4e863e" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmLogin' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="8b2a598a-e792-4167-85d9-d4af578c9932" CvTextArea="17, 81, 46, 11" CvTextArgument="Password" CvType="Text" DesignTimeRectangle="15, 80, 53, 13" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='Label2' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Password' /&gt;" Guid="a55008ad-1ebb-4f48-9e5c-f18c4aa4ffd0" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f8de5a7d0bf73e1dbc8b66943be3054f.png" xmlns="">0d_s23qp3ZESM36k2H-CXmw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

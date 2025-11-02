@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Order Confirmation",
+  "Type": "Screen",
+  "Id": "cffZgm2AbUyJZL_037rTmg",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/cffZgm2AbUyJZL_037rTmg",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/p23Dx8TUsE2_JmhqiMdiYQ",
+  "Created": "2025-10-29T17:17:15.5356808Z",
+  "Updated": "2025-10-29T17:17:15.5356808Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

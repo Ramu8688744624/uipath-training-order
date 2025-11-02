@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8kvChRx_5EW3x4NVRu_1xQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvElementArea="116, 143, 102, 21" CvType="InputBox" DesignTimeRectangle="117, 144, 100, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='txtCostCentre' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="ae9ee708-c09f-4b3d-9ff9-abb96b31382f" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmAddOrder' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvTextArea="22, 152, 56, 11" CvTextArgument="Cost centre" CvType="Text" DesignTimeRectangle="21, 151, 61, 13" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='Label6' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Cost centre' /&gt;" Guid="51298dac-cce1-401f-bfb4-5bdce4585f1b" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="77e2c77e8d2827ecabc615f77cf7a85b.png" xmlns="">0n_DS54JEN0ahj4mc8AcQzA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Tj9uSbqR8k62hqjWq2hI3g" Reference="0018ibJSw0WW8HnMvia6Uw/xxt3CwuxUEaNDd19lL71Jw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="406791c9-2214-40d5-bb51-4926309cc6d0" CvElementArea="99, 139, 66, 20" CvType="InputBox" DesignTimeRectangle="100, 139, 65, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='txtOption' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="ee2f189a-270b-4a4d-ae20-b8924cc9e4ea" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmMenu' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="406791c9-2214-40d5-bb51-4926309cc6d0" CvTextArea="16, 147, 74, 13" CvTextArgument="Option number:" CvType="Text" DesignTimeRectangle="15, 146, 79, 13" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='Label4' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Option number:' /&gt;" Guid="533fef58-bbb8-42ca-9502-fa7342e319e9" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="4" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="cfb7c007b39bd0b72e38c2cbaab52cc8.png" xmlns="">0lRa8K4Wvf0-FuO1qUNXhxw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

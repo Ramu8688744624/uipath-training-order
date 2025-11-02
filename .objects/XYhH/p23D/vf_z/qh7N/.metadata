@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Submit order",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "qh7NfeBCb0yqvG34PzKz0w",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/qh7NfeBCb0yqvG34PzKz0w",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/vf_zeo6HMEir556pfH3wqg",
+  "Created": "2025-10-29T14:32:45.9179Z",
+  "Updated": "2025-10-29T14:32:45.9179Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Sign in",
+  "Type": "Screen",
+  "Id": "17Cx60WztEKJVfeBiLfsnw",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/17Cx60WztEKJVfeBiLfsnw",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/Mdluwb_hv0u0cYqifcIV7A",
+  "Created": "2025-10-29T13:26:38.3075909Z",
+  "Updated": "2025-10-29T13:26:38.3075909Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

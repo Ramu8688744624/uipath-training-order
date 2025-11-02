@@ -1,0 +1,13 @@
+﻿{
+  "Name": "New Order",
+  "Type": "Screen",
+  "Id": "vf_zeo6HMEir556pfH3wqg",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/vf_zeo6HMEir556pfH3wqg",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/p23Dx8TUsE2_JmhqiMdiYQ",
+  "Created": "2025-10-29T14:28:43.6305376Z",
+  "Updated": "2025-10-29T14:28:43.6305376Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

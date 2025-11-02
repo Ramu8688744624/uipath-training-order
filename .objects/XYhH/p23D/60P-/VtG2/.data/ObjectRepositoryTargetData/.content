@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="In6j8Ru80kOkG983OsZnbw" Reference="0018ibJSw0WW8HnMvia6Uw/VtG2UjXzpEeAqh0nhvcfDg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="406791c9-2214-40d5-bb51-4926309cc6d0" CvElementArea="181, 136, 100, 25" CvTextArea="222, 143, 15, 11" CvTextArgument="Go" CvType="Button" DesignTimeRectangle="182, 137, 99, 23" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;wnd ctrlname='Button2' /&gt;" Guid="7e3a1d28-b93b-4cb1-a3da-d2c4159165c2" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmMenu' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="5cc9c1fa32c20c227caa58fed7595f0a.png" xmlns="">0zlZZbRB1K0iQl0mteGkKpw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

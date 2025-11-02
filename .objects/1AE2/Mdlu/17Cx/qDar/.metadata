@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Label 'Options'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "qDar8glFmUyLz_SfNAb3Dw",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/qDar8glFmUyLz_SfNAb3Dw",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/17Cx60WztEKJVfeBiLfsnw",
+  "Created": "2025-10-30T01:42:12.268866Z",
+  "Updated": "2025-10-30T01:42:12.268866Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

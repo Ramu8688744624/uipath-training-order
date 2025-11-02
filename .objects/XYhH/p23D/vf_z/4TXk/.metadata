@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Cost centre",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "4TXktdElYUe_cmexQ2KruQ",
+  "Reference": "0018ibJSw0WW8HnMvia6Uw/4TXktdElYUe_cmexQ2KruQ",
+  "ParentRef": "0018ibJSw0WW8HnMvia6Uw/vf_zeo6HMEir556pfH3wqg",
+  "Created": "2025-10-29T14:32:03.7763672Z",
+  "Updated": "2025-10-29T14:32:03.7763672Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

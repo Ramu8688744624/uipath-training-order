@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ZpUlC82ysUuyIex_nVLnKw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvElementArea="116, 68, 101, 21" CvType="InputBox" DesignTimeRectangle="117, 69, 100, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;wnd ctrlname='txtNumberReq' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' /&gt;" Guid="8cf3fb9b-f102-47f1-a091-bea8f9e9d2c2" IsResponsive="True" ScopeSelectorArgument="&lt;wnd app='trainingordersystem.exe' ctrlname='frmAddOrder' /&gt;" SearchSteps="FuzzySelector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bc1a3f8d-ce2e-47e7-b457-7d1f13b2a778" CvTextArea="18, 77, 78, 13" CvTextArgument="Number required" CvType="Text" DesignTimeRectangle="16, 76, 85, 13" ElementType="Text" FuzzySelectorArgument="&lt;wnd ctrlname='Label5' matching:ctrlname='fuzzy' fuzzylevel:ctrlname='0.0' check:text='Number required' /&gt;" Guid="14ab4e1f-7d18-4af5-9492-65dbe1688150" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6834d7c02d016c7b3afb00bf603a0de7.png" xmlns="">0dXxH-W7cm0mnfomJK4XHiw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
